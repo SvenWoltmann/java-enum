@@ -31,13 +31,32 @@
          unit-test in them. -->
     <sonar.coverage.exclusions>**/*.java</sonar.coverage.exclusions>
 
-    <sonar.issue.ignore.multicriteria>e1,e2</sonar.issue.ignore.multicriteria>
+    <sonar.issue.ignore.multicriteria>e1,e2,e3,e4,e5,e6,e7</sonar.issue.ignore.multicriteria>
     <!-- The examples print their results; System.out is the program's output, not logging. -->
     <sonar.issue.ignore.multicriteria.e1.ruleKey>java:S106</sonar.issue.ignore.multicriteria.e1.ruleKey>
     <sonar.issue.ignore.multicriteria.e1.resourceKey>**/*.java</sonar.issue.ignore.multicriteria.e1.resourceKey>
     <!-- MemoryFootprint calls System.gc() on purpose so that the histogram counts live objects only. -->
     <sonar.issue.ignore.multicriteria.e2.ruleKey>java:S1215</sonar.issue.ignore.multicriteria.e2.ruleKey>
     <sonar.issue.ignore.multicriteria.e2.resourceKey>**/benchmark/**/*.java</sonar.issue.ignore.multicriteria.e2.resourceKey>
+    <!-- The NullPointerException on unknown.equals() is caught and printed on purpose: it shows why
+         == is the safer comparison. -->
+    <sonar.issue.ignore.multicriteria.e3.ruleKey>javabugs:S2259</sonar.issue.ignore.multicriteria.e3.ruleKey>
+    <sonar.issue.ignore.multicriteria.e3.resourceKey>**/Comparing.java</sonar.issue.ignore.multicriteria.e3.resourceKey>
+    <!-- Each listing repeats its literal so that every line reads on its own in the article. -->
+    <sonar.issue.ignore.multicriteria.e4.ruleKey>java:S1192</sonar.issue.ignore.multicriteria.e4.ruleKey>
+    <sonar.issue.ignore.multicriteria.e4.resourceKey>**/*.java</sonar.issue.ignore.multicriteria.e4.resourceKey>
+    <!-- The default canTransitionTo() ignores its parameter; the constants with a class body override
+         it. -->
+    <sonar.issue.ignore.multicriteria.e5.ruleKey>java:S1172</sonar.issue.ignore.multicriteria.e5.ruleKey>
+    <sonar.issue.ignore.multicriteria.e5.resourceKey>**/behavior/bodies/OrderStatus.java</sonar.issue.ignore.multicriteria.e5.resourceKey>
+    <!-- The benchmarks fill a HashMap with enum keys on purpose: it is what the EnumMap is measured
+         against. -->
+    <sonar.issue.ignore.multicriteria.e6.ruleKey>java:S1640</sonar.issue.ignore.multicriteria.e6.ruleKey>
+    <sonar.issue.ignore.multicriteria.e6.resourceKey>**/benchmark/**/*.java</sonar.issue.ignore.multicriteria.e6.resourceKey>
+    <!-- setAccessible(true) on the enum constructor shows that even reflection cannot create a
+         constant. -->
+    <sonar.issue.ignore.multicriteria.e7.ruleKey>java:S3011</sonar.issue.ignore.multicriteria.e7.ruleKey>
+    <sonar.issue.ignore.multicriteria.e7.resourceKey>**/*.java</sonar.issue.ignore.multicriteria.e7.resourceKey>
   </properties>
 
   <dependencies>

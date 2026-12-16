@@ -58,7 +58,7 @@ public class EnumSetDemo {
     }
     try {
       none.add(null);
-    } catch (NullPointerException e) {
+    } catch (NullPointerException _) {
       System.out.println("NPE");
     }
   }

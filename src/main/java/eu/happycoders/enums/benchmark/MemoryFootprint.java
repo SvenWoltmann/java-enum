@@ -6,6 +6,7 @@ import static eu.happycoders.enums.OrderStatus.PAID;
 import static eu.happycoders.enums.OrderStatus.SHIPPED;
 
 import eu.happycoders.enums.OrderStatus;
+import java.nio.file.Path;
 import java.util.EnumMap;
 import java.util.EnumSet;
 import java.util.HashMap;
@@ -34,7 +35,9 @@ public class MemoryFootprint {
     }
     System.gc();
     long pid = ProcessHandle.current().pid();
-    new ProcessBuilder("jcmd", Long.toString(pid), "GC.class_histogram")
+    // jcmd from the JDK that runs this program, not whichever one the PATH finds first
+    String jcmd = Path.of(System.getProperty("java.home"), "bin", "jcmd").toString();
+    new ProcessBuilder(jcmd, Long.toString(pid), "GC.class_histogram")
         .inheritIO()
         .start()
         .waitFor();
