@@ -1,0 +1,52 @@
+== enumset
+6193:
+ num     #instances         #bytes  class name (module)
+-------------------------------------------------------
+   1:       1000000       24000000  java.util.RegularEnumSet (java.base@27)
+   2:          1173        4140216  [Ljava.lang.Object; (java.base@27)
+   3:         10184         625904  [B (java.base@27)
+   4:            80         554184  [Ljdk.internal.vm.FillerElement; (java.base@27)
+   5:          9928         238272  java.lang.String (java.base@27)
+   6:          1796         237208  java.lang.Class (java.base@27)
+   7:          1185          66864  [I (java.base@27)
+   8:          2159          51816  java.util.HashMap$Node (java.base@27)
+   9:             7          33456  [C (java.base@27)
+== hashset
+6196:
+ num     #instances         #bytes  class name (module)
+-------------------------------------------------------
+   1:       1000266       80033344  [Ljava.util.HashMap$Node; (java.base@27)
+   2:       3002159       72051816  java.util.HashMap$Node (java.base@27)
+   3:       1000270       40010800  java.util.HashMap (java.base@27)
+   4:       1000199       16003184  java.util.HashSet (java.base@27)
+   5:          1173        4140216  [Ljava.lang.Object; (java.base@27)
+   6:           234         638064  [Ljdk.internal.vm.FillerElement; (java.base@27)
+   7:         10185         625928  [B (java.base@27)
+   8:          9929         238296  java.lang.String (java.base@27)
+   9:          1794         236928  java.lang.Class (java.base@27)
+== enummap
+6199:
+ num     #instances         #bytes  class name (module)
+-------------------------------------------------------
+   1:       1000006       40000240  java.util.EnumMap (java.base@27)
+   2:       1001173       36140216  [Ljava.lang.Object; (java.base@27)
+   3:         10185         625928  [B (java.base@27)
+   4:           107         589280  [Ljdk.internal.vm.FillerElement; (java.base@27)
+   5:          9929         238296  java.lang.String (java.base@27)
+   6:          1796         237208  java.lang.Class (java.base@27)
+   7:          1187          66896  [I (java.base@27)
+   8:          2159          51816  java.util.HashMap$Node (java.base@27)
+   9:             7          33456  [C (java.base@27)
+== hashmap
+6202:
+ num     #instances         #bytes  class name (module)
+-------------------------------------------------------
+   1:       4002159       96051816  java.util.HashMap$Node (java.base@27)
+   2:       1000266       80033344  [Ljava.util.HashMap$Node; (java.base@27)
+   3:       1000270       40010800  java.util.HashMap (java.base@27)
+   4:          1173        4140216  [Ljava.lang.Object; (java.base@27)
+   5:           204        1000136  [Ljdk.internal.vm.FillerElement; (java.base@27)
+   6:         10185         625928  [B (java.base@27)
+   7:          9929         238296  java.lang.String (java.base@27)
+   8:          1794         236928  java.lang.Class (java.base@27)
+   9:          1185          66864  [I (java.base@27)

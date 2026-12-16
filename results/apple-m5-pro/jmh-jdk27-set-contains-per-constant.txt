@@ -1,0 +1,671 @@
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/private/tmp/claude-501/s/248877844767/scratchpad/enum/repo/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# JMH version: 1.37
+# VM version: JDK 27, OpenJDK 64-Bit Server VM, 27+35-2325
+# VM invoker: /Users/sven/.sdkman/candidates/java/27.0.0+35-open/bin/java
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: eu.happycoders.enums.benchmark.SetContainsPerConstantBenchmark.enumSet
+# Parameters: (constant = NEW)
+
+# Run progress: 0,00% complete, ETA 00:03:20
+# Fork: 1 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/private/tmp/claude-501/s/248877844767/scratchpad/enum/repo/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: NEW: bucket 13
+PAID: bucket 3
+SHIPPED: bucket 4
+DELIVERED: bucket 0
+CANCELLED: bucket 4
+0,761 ns/op
+# Warmup Iteration   2: 0,762 ns/op
+# Warmup Iteration   3: 0,671 ns/op
+# Warmup Iteration   4: 0,662 ns/op
+# Warmup Iteration   5: 0,664 ns/op
+Iteration   1: 0,664 ns/op
+Iteration   2: 0,663 ns/op
+Iteration   3: 0,665 ns/op
+Iteration   4: 0,667 ns/op
+Iteration   5: 0,662 ns/op
+
+# Run progress: 5,00% complete, ETA 00:03:13
+# Fork: 2 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/private/tmp/claude-501/s/248877844767/scratchpad/enum/repo/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: NEW: bucket 13
+PAID: bucket 3
+SHIPPED: bucket 4
+DELIVERED: bucket 0
+CANCELLED: bucket 4
+0,756 ns/op
+# Warmup Iteration   2: 0,776 ns/op
+# Warmup Iteration   3: 0,657 ns/op
+# Warmup Iteration   4: 0,659 ns/op
+# Warmup Iteration   5: 0,659 ns/op
+Iteration   1: 0,657 ns/op
+Iteration   2: 0,661 ns/op
+Iteration   3: 0,659 ns/op
+Iteration   4: 0,658 ns/op
+Iteration   5: 0,723 ns/op
+
+
+Result "eu.happycoders.enums.benchmark.SetContainsPerConstantBenchmark.enumSet":
+  0,668 ±(99.9%) 0,030 ns/op [Average]
+  (min, avg, max) = (0,657, 0,668, 0,723), stdev = 0,020
+  CI (99.9%): [0,638, 0,698] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 27, OpenJDK 64-Bit Server VM, 27+35-2325
+# VM invoker: /Users/sven/.sdkman/candidates/java/27.0.0+35-open/bin/java
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: eu.happycoders.enums.benchmark.SetContainsPerConstantBenchmark.enumSet
+# Parameters: (constant = PAID)
+
+# Run progress: 10,00% complete, ETA 00:03:03
+# Fork: 1 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/private/tmp/claude-501/s/248877844767/scratchpad/enum/repo/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: NEW: bucket 13
+PAID: bucket 3
+SHIPPED: bucket 4
+DELIVERED: bucket 0
+CANCELLED: bucket 4
+0,732 ns/op
+# Warmup Iteration   2: 0,732 ns/op
+# Warmup Iteration   3: 0,639 ns/op
+# Warmup Iteration   4: 0,638 ns/op
+# Warmup Iteration   5: 0,641 ns/op
+Iteration   1: 0,644 ns/op
+Iteration   2: 0,638 ns/op
+Iteration   3: 0,641 ns/op
+Iteration   4: 0,639 ns/op
+Iteration   5: 0,641 ns/op
+
+# Run progress: 15,00% complete, ETA 00:02:53
+# Fork: 2 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/private/tmp/claude-501/s/248877844767/scratchpad/enum/repo/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: NEW: bucket 13
+PAID: bucket 3
+SHIPPED: bucket 4
+DELIVERED: bucket 0
+CANCELLED: bucket 4
+0,733 ns/op
+# Warmup Iteration   2: 0,757 ns/op
+# Warmup Iteration   3: 0,638 ns/op
+# Warmup Iteration   4: 0,642 ns/op
+# Warmup Iteration   5: 0,643 ns/op
+Iteration   1: 0,644 ns/op
+Iteration   2: 0,639 ns/op
+Iteration   3: 0,647 ns/op
+Iteration   4: 0,642 ns/op
+Iteration   5: 0,643 ns/op
+
+
+Result "eu.happycoders.enums.benchmark.SetContainsPerConstantBenchmark.enumSet":
+  0,642 ±(99.9%) 0,004 ns/op [Average]
+  (min, avg, max) = (0,638, 0,642, 0,647), stdev = 0,003
+  CI (99.9%): [0,637, 0,646] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 27, OpenJDK 64-Bit Server VM, 27+35-2325
+# VM invoker: /Users/sven/.sdkman/candidates/java/27.0.0+35-open/bin/java
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: eu.happycoders.enums.benchmark.SetContainsPerConstantBenchmark.enumSet
+# Parameters: (constant = SHIPPED)
+
+# Run progress: 20,00% complete, ETA 00:02:42
+# Fork: 1 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/private/tmp/claude-501/s/248877844767/scratchpad/enum/repo/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: NEW: bucket 13
+PAID: bucket 3
+SHIPPED: bucket 4
+DELIVERED: bucket 0
+CANCELLED: bucket 4
+0,757 ns/op
+# Warmup Iteration   2: 0,780 ns/op
+# Warmup Iteration   3: 0,670 ns/op
+# Warmup Iteration   4: 0,668 ns/op
+# Warmup Iteration   5: 0,700 ns/op
+Iteration   1: 0,669 ns/op
+Iteration   2: 0,668 ns/op
+Iteration   3: 0,672 ns/op
+Iteration   4: 0,668 ns/op
+Iteration   5: 0,672 ns/op
+
+# Run progress: 25,00% complete, ETA 00:02:32
+# Fork: 2 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/private/tmp/claude-501/s/248877844767/scratchpad/enum/repo/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: NEW: bucket 13
+PAID: bucket 3
+SHIPPED: bucket 4
+DELIVERED: bucket 0
+CANCELLED: bucket 4
+0,755 ns/op
+# Warmup Iteration   2: 0,757 ns/op
+# Warmup Iteration   3: 0,668 ns/op
+# Warmup Iteration   4: 0,686 ns/op
+# Warmup Iteration   5: 0,670 ns/op
+Iteration   1: 0,687 ns/op
+Iteration   2: 0,668 ns/op
+Iteration   3: 0,668 ns/op
+Iteration   4: 0,670 ns/op
+Iteration   5: 0,670 ns/op
+
+
+Result "eu.happycoders.enums.benchmark.SetContainsPerConstantBenchmark.enumSet":
+  0,671 ±(99.9%) 0,009 ns/op [Average]
+  (min, avg, max) = (0,668, 0,671, 0,687), stdev = 0,006
+  CI (99.9%): [0,662, 0,680] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 27, OpenJDK 64-Bit Server VM, 27+35-2325
+# VM invoker: /Users/sven/.sdkman/candidates/java/27.0.0+35-open/bin/java
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: eu.happycoders.enums.benchmark.SetContainsPerConstantBenchmark.enumSet
+# Parameters: (constant = DELIVERED)
+
+# Run progress: 30,00% complete, ETA 00:02:22
+# Fork: 1 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/private/tmp/claude-501/s/248877844767/scratchpad/enum/repo/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: NEW: bucket 13
+PAID: bucket 3
+SHIPPED: bucket 4
+DELIVERED: bucket 0
+CANCELLED: bucket 4
+0,753 ns/op
+# Warmup Iteration   2: 0,734 ns/op
+# Warmup Iteration   3: 0,643 ns/op
+# Warmup Iteration   4: 0,639 ns/op
+# Warmup Iteration   5: 0,641 ns/op
+Iteration   1: 0,641 ns/op
+Iteration   2: 0,655 ns/op
+Iteration   3: 0,642 ns/op
+Iteration   4: 0,677 ns/op
+Iteration   5: 0,640 ns/op
+
+# Run progress: 35,00% complete, ETA 00:02:12
+# Fork: 2 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/private/tmp/claude-501/s/248877844767/scratchpad/enum/repo/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: NEW: bucket 13
+PAID: bucket 3
+SHIPPED: bucket 4
+DELIVERED: bucket 0
+CANCELLED: bucket 4
+0,732 ns/op
+# Warmup Iteration   2: 0,732 ns/op
+# Warmup Iteration   3: 0,644 ns/op
+# Warmup Iteration   4: 0,639 ns/op
+# Warmup Iteration   5: 0,674 ns/op
+Iteration   1: 0,644 ns/op
+Iteration   2: 0,641 ns/op
+Iteration   3: 0,641 ns/op
+Iteration   4: 0,640 ns/op
+Iteration   5: 0,641 ns/op
+
+
+Result "eu.happycoders.enums.benchmark.SetContainsPerConstantBenchmark.enumSet":
+  0,646 ±(99.9%) 0,018 ns/op [Average]
+  (min, avg, max) = (0,640, 0,646, 0,677), stdev = 0,012
+  CI (99.9%): [0,629, 0,664] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 27, OpenJDK 64-Bit Server VM, 27+35-2325
+# VM invoker: /Users/sven/.sdkman/candidates/java/27.0.0+35-open/bin/java
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: eu.happycoders.enums.benchmark.SetContainsPerConstantBenchmark.enumSet
+# Parameters: (constant = CANCELLED)
+
+# Run progress: 40,00% complete, ETA 00:02:02
+# Fork: 1 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/private/tmp/claude-501/s/248877844767/scratchpad/enum/repo/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: NEW: bucket 13
+PAID: bucket 3
+SHIPPED: bucket 4
+DELIVERED: bucket 0
+CANCELLED: bucket 4
+0,732 ns/op
+# Warmup Iteration   2: 0,760 ns/op
+# Warmup Iteration   3: 0,639 ns/op
+# Warmup Iteration   4: 0,642 ns/op
+# Warmup Iteration   5: 0,673 ns/op
+Iteration   1: 0,637 ns/op
+Iteration   2: 0,640 ns/op
+Iteration   3: 0,640 ns/op
+Iteration   4: 0,671 ns/op
+Iteration   5: 0,637 ns/op
+
+# Run progress: 45,00% complete, ETA 00:01:52
+# Fork: 2 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/private/tmp/claude-501/s/248877844767/scratchpad/enum/repo/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: NEW: bucket 13
+PAID: bucket 3
+SHIPPED: bucket 4
+DELIVERED: bucket 0
+CANCELLED: bucket 4
+0,752 ns/op
+# Warmup Iteration   2: 0,753 ns/op
+# Warmup Iteration   3: 0,637 ns/op
+# Warmup Iteration   4: 0,639 ns/op
+# Warmup Iteration   5: 0,638 ns/op
+Iteration   1: 0,640 ns/op
+Iteration   2: 0,642 ns/op
+Iteration   3: 0,646 ns/op
+Iteration   4: 0,672 ns/op
+Iteration   5: 0,640 ns/op
+
+
+Result "eu.happycoders.enums.benchmark.SetContainsPerConstantBenchmark.enumSet":
+  0,647 ±(99.9%) 0,020 ns/op [Average]
+  (min, avg, max) = (0,637, 0,647, 0,672), stdev = 0,013
+  CI (99.9%): [0,626, 0,667] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 27, OpenJDK 64-Bit Server VM, 27+35-2325
+# VM invoker: /Users/sven/.sdkman/candidates/java/27.0.0+35-open/bin/java
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: eu.happycoders.enums.benchmark.SetContainsPerConstantBenchmark.hashSet
+# Parameters: (constant = NEW)
+
+# Run progress: 50,00% complete, ETA 00:01:41
+# Fork: 1 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/private/tmp/claude-501/s/248877844767/scratchpad/enum/repo/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: NEW: bucket 13
+PAID: bucket 3
+SHIPPED: bucket 4
+DELIVERED: bucket 0
+CANCELLED: bucket 4
+1,193 ns/op
+# Warmup Iteration   2: 1,191 ns/op
+# Warmup Iteration   3: 1,184 ns/op
+# Warmup Iteration   4: 1,187 ns/op
+# Warmup Iteration   5: 1,186 ns/op
+Iteration   1: 1,197 ns/op
+Iteration   2: 1,208 ns/op
+Iteration   3: 1,205 ns/op
+Iteration   4: 1,183 ns/op
+Iteration   5: 1,184 ns/op
+
+# Run progress: 55,00% complete, ETA 00:01:31
+# Fork: 2 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/private/tmp/claude-501/s/248877844767/scratchpad/enum/repo/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: NEW: bucket 7
+PAID: bucket 2
+SHIPPED: bucket 8
+DELIVERED: bucket 7
+CANCELLED: bucket 2
+1,223 ns/op
+# Warmup Iteration   2: 1,233 ns/op
+# Warmup Iteration   3: 1,231 ns/op
+# Warmup Iteration   4: 1,221 ns/op
+# Warmup Iteration   5: 1,236 ns/op
+Iteration   1: 1,234 ns/op
+Iteration   2: 1,228 ns/op
+Iteration   3: 1,225 ns/op
+Iteration   4: 1,228 ns/op
+Iteration   5: 1,235 ns/op
+
+
+Result "eu.happycoders.enums.benchmark.SetContainsPerConstantBenchmark.hashSet":
+  1,213 ±(99.9%) 0,030 ns/op [Average]
+  (min, avg, max) = (1,183, 1,213, 1,235), stdev = 0,020
+  CI (99.9%): [1,183, 1,243] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 27, OpenJDK 64-Bit Server VM, 27+35-2325
+# VM invoker: /Users/sven/.sdkman/candidates/java/27.0.0+35-open/bin/java
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: eu.happycoders.enums.benchmark.SetContainsPerConstantBenchmark.hashSet
+# Parameters: (constant = PAID)
+
+# Run progress: 60,00% complete, ETA 00:01:21
+# Fork: 1 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/private/tmp/claude-501/s/248877844767/scratchpad/enum/repo/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: NEW: bucket 13
+PAID: bucket 3
+SHIPPED: bucket 4
+DELIVERED: bucket 0
+CANCELLED: bucket 4
+1,196 ns/op
+# Warmup Iteration   2: 1,221 ns/op
+# Warmup Iteration   3: 1,210 ns/op
+# Warmup Iteration   4: 1,192 ns/op
+# Warmup Iteration   5: 1,194 ns/op
+Iteration   1: 1,222 ns/op
+Iteration   2: 1,189 ns/op
+Iteration   3: 1,217 ns/op
+Iteration   4: 1,198 ns/op
+Iteration   5: 1,192 ns/op
+
+# Run progress: 65,00% complete, ETA 00:01:11
+# Fork: 2 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/private/tmp/claude-501/s/248877844767/scratchpad/enum/repo/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: NEW: bucket 13
+PAID: bucket 3
+SHIPPED: bucket 4
+DELIVERED: bucket 0
+CANCELLED: bucket 4
+1,177 ns/op
+# Warmup Iteration   2: 1,184 ns/op
+# Warmup Iteration   3: 1,189 ns/op
+# Warmup Iteration   4: 1,174 ns/op
+# Warmup Iteration   5: 1,182 ns/op
+Iteration   1: 1,175 ns/op
+Iteration   2: 1,198 ns/op
+Iteration   3: 1,204 ns/op
+Iteration   4: 1,207 ns/op
+Iteration   5: 1,211 ns/op
+
+
+Result "eu.happycoders.enums.benchmark.SetContainsPerConstantBenchmark.hashSet":
+  1,201 ±(99.9%) 0,021 ns/op [Average]
+  (min, avg, max) = (1,175, 1,201, 1,222), stdev = 0,014
+  CI (99.9%): [1,180, 1,223] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 27, OpenJDK 64-Bit Server VM, 27+35-2325
+# VM invoker: /Users/sven/.sdkman/candidates/java/27.0.0+35-open/bin/java
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: eu.happycoders.enums.benchmark.SetContainsPerConstantBenchmark.hashSet
+# Parameters: (constant = SHIPPED)
+
+# Run progress: 70,00% complete, ETA 00:01:01
+# Fork: 1 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/private/tmp/claude-501/s/248877844767/scratchpad/enum/repo/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: NEW: bucket 13
+PAID: bucket 3
+SHIPPED: bucket 4
+DELIVERED: bucket 0
+CANCELLED: bucket 4
+1,216 ns/op
+# Warmup Iteration   2: 1,252 ns/op
+# Warmup Iteration   3: 1,236 ns/op
+# Warmup Iteration   4: 1,210 ns/op
+# Warmup Iteration   5: 1,202 ns/op
+Iteration   1: 1,213 ns/op
+Iteration   2: 1,219 ns/op
+Iteration   3: 1,198 ns/op
+Iteration   4: 1,200 ns/op
+Iteration   5: 1,211 ns/op
+
+# Run progress: 75,00% complete, ETA 00:00:50
+# Fork: 2 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/private/tmp/claude-501/s/248877844767/scratchpad/enum/repo/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: NEW: bucket 13
+PAID: bucket 3
+SHIPPED: bucket 4
+DELIVERED: bucket 0
+CANCELLED: bucket 4
+1,197 ns/op
+# Warmup Iteration   2: 1,196 ns/op
+# Warmup Iteration   3: 1,187 ns/op
+# Warmup Iteration   4: 1,201 ns/op
+# Warmup Iteration   5: 1,197 ns/op
+Iteration   1: 1,204 ns/op
+Iteration   2: 1,201 ns/op
+Iteration   3: 1,190 ns/op
+Iteration   4: 1,194 ns/op
+Iteration   5: 1,200 ns/op
+
+
+Result "eu.happycoders.enums.benchmark.SetContainsPerConstantBenchmark.hashSet":
+  1,203 ±(99.9%) 0,013 ns/op [Average]
+  (min, avg, max) = (1,190, 1,203, 1,219), stdev = 0,009
+  CI (99.9%): [1,190, 1,216] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 27, OpenJDK 64-Bit Server VM, 27+35-2325
+# VM invoker: /Users/sven/.sdkman/candidates/java/27.0.0+35-open/bin/java
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: eu.happycoders.enums.benchmark.SetContainsPerConstantBenchmark.hashSet
+# Parameters: (constant = DELIVERED)
+
+# Run progress: 80,00% complete, ETA 00:00:40
+# Fork: 1 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/private/tmp/claude-501/s/248877844767/scratchpad/enum/repo/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: NEW: bucket 13
+PAID: bucket 3
+SHIPPED: bucket 4
+DELIVERED: bucket 0
+CANCELLED: bucket 4
+0,970 ns/op
+# Warmup Iteration   2: 0,966 ns/op
+# Warmup Iteration   3: 0,957 ns/op
+# Warmup Iteration   4: 0,964 ns/op
+# Warmup Iteration   5: 0,956 ns/op
+Iteration   1: 0,960 ns/op
+Iteration   2: 0,958 ns/op
+Iteration   3: 0,964 ns/op
+Iteration   4: 0,962 ns/op
+Iteration   5: 0,961 ns/op
+
+# Run progress: 85,00% complete, ETA 00:00:30
+# Fork: 2 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/private/tmp/claude-501/s/248877844767/scratchpad/enum/repo/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: NEW: bucket 7
+PAID: bucket 2
+SHIPPED: bucket 8
+DELIVERED: bucket 7
+CANCELLED: bucket 2
+1,189 ns/op
+# Warmup Iteration   2: 1,179 ns/op
+# Warmup Iteration   3: 1,169 ns/op
+# Warmup Iteration   4: 1,167 ns/op
+# Warmup Iteration   5: 1,163 ns/op
+Iteration   1: 1,171 ns/op
+Iteration   2: 1,172 ns/op
+Iteration   3: 1,227 ns/op
+Iteration   4: 1,168 ns/op
+Iteration   5: 1,166 ns/op
+
+
+Result "eu.happycoders.enums.benchmark.SetContainsPerConstantBenchmark.hashSet":
+  1,071 ±(99.9%) 0,177 ns/op [Average]
+  (min, avg, max) = (0,958, 1,071, 1,227), stdev = 0,117
+  CI (99.9%): [0,894, 1,248] (assumes normal distribution)
+
+
+# JMH version: 1.37
+# VM version: JDK 27, OpenJDK 64-Bit Server VM, 27+35-2325
+# VM invoker: /Users/sven/.sdkman/candidates/java/27.0.0+35-open/bin/java
+# VM options: <none>
+# Blackhole mode: compiler (auto-detected, use -Djmh.blackhole.autoDetect=false to disable)
+# Warmup: 5 iterations, 1 s each
+# Measurement: 5 iterations, 1 s each
+# Timeout: 10 min per iteration
+# Threads: 1 thread, will synchronize iterations
+# Benchmark mode: Average time, time/op
+# Benchmark: eu.happycoders.enums.benchmark.SetContainsPerConstantBenchmark.hashSet
+# Parameters: (constant = CANCELLED)
+
+# Run progress: 90,00% complete, ETA 00:00:20
+# Fork: 1 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/private/tmp/claude-501/s/248877844767/scratchpad/enum/repo/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: NEW: bucket 13
+PAID: bucket 3
+SHIPPED: bucket 4
+DELIVERED: bucket 0
+CANCELLED: bucket 4
+1,169 ns/op
+# Warmup Iteration   2: 1,160 ns/op
+# Warmup Iteration   3: 1,156 ns/op
+# Warmup Iteration   4: 1,150 ns/op
+# Warmup Iteration   5: 1,157 ns/op
+Iteration   1: 1,155 ns/op
+Iteration   2: 1,156 ns/op
+Iteration   3: 1,168 ns/op
+Iteration   4: 1,163 ns/op
+Iteration   5: 1,154 ns/op
+
+# Run progress: 95,00% complete, ETA 00:00:10
+# Fork: 2 of 2
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::objectFieldOffset has been called by org.openjdk.jmh.util.Utils (file:/private/tmp/claude-501/s/248877844767/scratchpad/enum/repo/target/benchmarks.jar)
+WARNING: Please consider reporting this to the maintainers of class org.openjdk.jmh.util.Utils
+WARNING: sun.misc.Unsafe::objectFieldOffset will be removed in a future release
+# Warmup Iteration   1: NEW: bucket 13
+PAID: bucket 3
+SHIPPED: bucket 4
+DELIVERED: bucket 0
+CANCELLED: bucket 4
+1,150 ns/op
+# Warmup Iteration   2: 1,149 ns/op
+# Warmup Iteration   3: 1,149 ns/op
+# Warmup Iteration   4: 1,146 ns/op
+# Warmup Iteration   5: 1,145 ns/op
+Iteration   1: 1,148 ns/op
+Iteration   2: 1,152 ns/op
+Iteration   3: 1,165 ns/op
+Iteration   4: 1,147 ns/op
+Iteration   5: 1,150 ns/op
+
+
+Result "eu.happycoders.enums.benchmark.SetContainsPerConstantBenchmark.hashSet":
+  1,156 ±(99.9%) 0,011 ns/op [Average]
+  (min, avg, max) = (1,147, 1,156, 1,168), stdev = 0,007
+  CI (99.9%): [1,145, 1,167] (assumes normal distribution)
+
+
+# Run complete. Total time: 00:03:23
+
+REMEMBER: The numbers below are just data. To gain reusable insights, you need to follow up on
+why the numbers are the way they are. Use profilers (see -prof, -lprof), design factorial
+experiments, perform baseline and negative tests that provide experimental control, make sure
+the benchmarking environment is safe on JVM/OS/HW level, ask for reviews from the domain experts.
+Do not assume the numbers tell you what you want them to tell.
+
+NOTE: Current JVM experimentally supports Compiler Blackholes, and they are in use. Please exercise
+extra caution when trusting the results, look into the generated code to check the benchmark still
+works, and factor in a small probability of new VM bugs. Additionally, while comparisons between
+different JVMs are already problematic, the performance difference caused by different Blackhole
+modes can be very significant. Please make sure you use the consistent Blackhole mode for comparisons.
+
+Benchmark                                (constant)  Mode  Cnt  Score   Error  Units
+SetContainsPerConstantBenchmark.enumSet         NEW  avgt   10  0,668 ± 0,030  ns/op
+SetContainsPerConstantBenchmark.enumSet        PAID  avgt   10  0,642 ± 0,004  ns/op
+SetContainsPerConstantBenchmark.enumSet     SHIPPED  avgt   10  0,671 ± 0,009  ns/op
+SetContainsPerConstantBenchmark.enumSet   DELIVERED  avgt   10  0,646 ± 0,018  ns/op
+SetContainsPerConstantBenchmark.enumSet   CANCELLED  avgt   10  0,647 ± 0,020  ns/op
+SetContainsPerConstantBenchmark.hashSet         NEW  avgt   10  1,213 ± 0,030  ns/op
+SetContainsPerConstantBenchmark.hashSet        PAID  avgt   10  1,201 ± 0,021  ns/op
+SetContainsPerConstantBenchmark.hashSet     SHIPPED  avgt   10  1,203 ± 0,013  ns/op
+SetContainsPerConstantBenchmark.hashSet   DELIVERED  avgt   10  1,071 ± 0,177  ns/op
+SetContainsPerConstantBenchmark.hashSet   CANCELLED  avgt   10  1,156 ± 0,011  ns/op
+
+Benchmark result is saved to results/apple-m5-pro/jmh-jdk27-set-contains-per-constant.json
