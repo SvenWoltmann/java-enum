@@ -36,7 +36,6 @@ public class Converting {
     tryValueOf(null);
     System.out.println();
 
-    System.out.println(OrderStatus.valueOf("shipped".toUpperCase()));
     System.out.println(find("SHIPPED"));
     System.out.println(find("RETURNED"));
     System.out.println();
