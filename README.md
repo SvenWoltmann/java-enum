@@ -11,7 +11,7 @@ The code of the HappyCoders.eu article on enums in Java.
 
 | Article | Package |
 |---|---|
-| Java Enum: Methods, Examples, and How It Works ([German](https://www.happycoders.eu/de/java/java-enum/)) | `eu.happycoders.enums` |
+| Java Enum: Methods, Examples, and How It Works ([English](https://www.happycoders.eu/java/java-enum/), [German](https://www.happycoders.eu/de/java/java-enum/)) | `eu.happycoders.enums` |
 
 ## Running the code
 
